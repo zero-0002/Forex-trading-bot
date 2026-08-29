@@ -4,6 +4,8 @@ from talib import ATR
 from backtesting.lib import cross
 
 
+import utils.transport
+import utils.session
 def nz(x, y=None):
     if x is np.nan or x is None:
         if y is not None and y is not np.nan:
